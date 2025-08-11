@@ -3,11 +3,12 @@
 client_id = "89b32492e1e5d8cef12dab31e0296a1f"
 name = "Moonglow Moon Apps"
 handle = "moonglow-moon-apps"
-application_url = "https://example.com/"
+application_url = "https://parents-licensing-flashers-manga.trycloudflare.com"
 embedded = true
 
 [build]
 include_config_on_deploy = true
+automatically_update_urls_on_dev = true
 
 [webhooks]
 api_version = "2025-07"
@@ -17,7 +18,7 @@ api_version = "2025-07"
 scopes = "write_products"
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = ["https://parents-licensing-flashers-manga.trycloudflare.com/auth/callback", "https://parents-licensing-flashers-manga.trycloudflare.com/auth/shopify/callback", "https://parents-licensing-flashers-manga.trycloudflare.com/api/auth/callback"]
 
 [pos]
 embedded = false
